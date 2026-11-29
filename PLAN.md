@@ -141,4 +141,15 @@ tested".
 
 ## Amendments
 
-None yet.
+### A1, 29 November 2026, while the bank was being built
+
+Written with 423 of 2,700 training runs complete. I had looked at no accuracy and had
+asked no language model anything.
+
+P10 says the language models are "put through the search". The search needs a ranking
+of all 150 configurations on a task, and a language model answers 240 sampled pairs,
+which is not a ranking. I fix the meaning now: a language model's speedup is read off
+the E2 exchange-rate curve at its measured pairwise accuracy, as the speedup of a
+ranker with that much taste. This assumes its errors are spread like the noisy
+ranker's. The rule of thumb and the cross-task model give a full ranking and are put
+through the search directly, as planned. No numeric line changes.
