@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:37,  2.96it/s]Loading weights:  80%|███████▉  | 231/290 [00:00<00:00, 679.69it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 581.58it/s]
+qwen05: 20/240
+qwen05: 40/240
+qwen05: 60/240
+qwen05: 80/240
+qwen05: 100/240
+qwen05: 120/240
+qwen05: 140/240
+qwen05: 160/240
+qwen05: 180/240
+qwen05: 200/240
+qwen05: 220/240
+qwen05: 240/240
+/home/architect/Taste-Rate_what-research-taste-is-worth/data/lm_qwen05.jsonl

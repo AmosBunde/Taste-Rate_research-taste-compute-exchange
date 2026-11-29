@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<04:17,  1.31it/s]Loading weights:  54%|█████▍    | 183/338 [00:00<00:00, 282.75it/s]Loading weights:  83%|████████▎ | 280/338 [00:01<00:00, 280.29it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 243.87it/s]
+qwen15: 20/240
+qwen15: 40/240
+qwen15: 60/240
+qwen15: 80/240
+qwen15: 100/240
+qwen15: 120/240
+qwen15: 140/240
+qwen15: 160/240
+qwen15: 180/240
+qwen15: 200/240
+qwen15: 220/240
+qwen15: 240/240
+/home/architect/Taste-Rate_what-research-taste-is-worth/data/lm_qwen15.jsonl
