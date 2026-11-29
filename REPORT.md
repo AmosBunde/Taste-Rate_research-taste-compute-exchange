@@ -13,8 +13,10 @@ every candidate experiment has been run three times.
 - **Taste converts to experiments at a steep, convex rate.** A ranker that orders 60% of
   pairs correctly needs half as many experiments as random choice. At 70% it needs 3.7
   times fewer, at 80% 5.8 times, at 90% 11.8 times.
-- **The rate depends heavily on how rare good ideas are.** Where one configuration in
-  150 is good, taste of 0.8 is worth 3 to 26 times. Where one in six is, about 5 times.
+- **The rate differs by an order of magnitude between tasks.** Taste of 0.8 is worth 3
+  times on one task and 26 on another. Both of those tasks have a single good
+  configuration in 150, so rarity alone does not explain it; how far the best stands
+  above the rest does.
 - **Most of the value is in avoiding bad ideas.** A ranker that tells good from bad but
   cannot choose among the good keeps 59% of the speedup.
 - **Pairwise accuracy does not fix the speedup.** A rule of thumb written before the
@@ -75,9 +77,14 @@ point of the best configuration, divided by the number a ranker needs.
 
 The spread between tasks is larger than the effect of ten points of taste. Random
 choice needs 10 to 13 experiments on the three tasks where 11 to 24 configurations are
-good, and 33 to 78 on the three where 1 to 4 are. Taste is worth the most where good
-ideas are rarest. A single exchange rate for "research" does not exist in this data;
-there is one per pool.
+good, and 33 to 78 on the three where 1 to 4 are, so rarity sets how slow random search
+is. It does not set what taste is worth. Two tasks have a single good configuration:
+on spirals taste of 0.8 gives a speedup of 26, on synth_easy 3.2, the lowest of the
+six. On spirals the best configurations stand far above the rest (the top quartile
+spans 34 points), so a noisy ranker still puts one first. On synth_easy the top
+quartile spans 7 points and the single best is surrounded by near misses that a noisy
+ranker cannot tell from it. A single exchange rate for "research" does not exist in
+this data; there is one per pool, and it depends on the shape of the pool's top.
 
 **P4 supported.** A ranker with taste 0.8 everywhere has a speedup of 5.9. One with
 taste 0.8 at telling configurations inside the top quartile from those outside it, and
@@ -171,8 +178,8 @@ predictor.
 ## What this suggests for measuring research taste
 
 1. **Report the pool.** The same taste was worth 3 times on one task and 26 on another.
-   A taste measurement without the base rate of good ideas cannot be converted into
-   acceleration.
+   A taste measurement cannot be converted into acceleration without the base rate of
+   good ideas and how far the best ones stand above the rest.
 2. **Measure acceleration directly where possible.** Pairwise accuracy and speedup
    disagreed on which of two predictors was better.
 3. **Separate ruling out from picking the winner.** They have different values, and

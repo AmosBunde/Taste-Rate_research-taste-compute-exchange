@@ -55,8 +55,10 @@ compute multiplier.
 
 - **The rate is steep and convex.** Each ten points of taste multiplies the speedup by
   more than the last.
-- **It depends on how rare good ideas are.** Taste of 0.8 is worth 3 times on one task
-  and 26 on another. There is one exchange rate per pool of ideas, not one for research.
+- **It differs by an order of magnitude between tasks.** Taste of 0.8 is worth 3 times
+  on one task and 26 on another, and both have a single good configuration in 150. What
+  differs is how far the best stands above the rest. There is one exchange rate per
+  pool of ideas, not one for research.
 - **Most of the value is in avoiding bad ideas.** A ranker that tells good from bad and
   cannot choose among the good keeps 59% of the speedup.
 - **A taste score did not predict acceleration.** A rule of thumb written before the
